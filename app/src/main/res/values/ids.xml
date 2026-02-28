@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="seekBar" type="id"/>
+    <item name="percentText" type="id"/>
+    <item name="startBtn" type="id"/>
+    <item name="stopBtn" type="id"/>
+    <item name="selectSongBtn" type="id"/>
+    <item name="stopSongBtn" type="id"/>
+    <item name="saveBtn" type="id"/>
+    <item name="increaseBtn" type="id"/>
+    <item name="decreaseBtn" type="id"/>
+    <item name="demoBtn" type="id"/>
+    <item name="stopDemoBtn" type="id"/>
+    <item name="demoVideoView" type="id"/>
+</resources>
